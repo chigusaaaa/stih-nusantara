@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Layanan Bantuan Hukum (Mobile) — STIH Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brass-gold': '#B8860B',
+        'deep-navy': '#0F2137',
+        'warm-ivory': '#FAF8F4',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'warning': '#9A3412',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0F2137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B3452',
+        'light-on-primary-container': '#EBF1FF',
+        'light-secondary': '#B8860B',
+        'light-on-secondary': '#0F2137',
+        'light-secondary-container': '#FDF3D7',
+        'light-on-secondary-container': '#5D4200',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8F4',
+        'light-on-background': '#1E293B',
+        'light-surface': '#FAF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F0E8',
+        'light-surface-container': '#EDE7DC',
+        'light-surface-container-high': '#E5DEC9',
+        'light-on-surface': '#1E293B',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Sticky Mobile Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+    <div class="px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+      <a href="#beranda" class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded bg-deep-navy flex items-center justify-center border border-brass-gold">
+          <span class="material-symbols-outlined text-title-lg text-brass-gold" aria-hidden="true">balance</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary leading-tight">STIH Nusantara</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Detail Bantuan Hukum</span>
+        </div>
+      </a>
+      <button type="button" aria-label="Buka menu navigasi" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-primary">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Banner Breadcrumb Ringkas -->
+    <section class="bg-deep-navy text-light-on-primary px-gutter-md py-gutter-md border-b-4 border-brass-gold flex flex-col gap-gutter-xs">
+      <a href="#lbh" class="inline-flex w-fit items-center gap-gutter-xs font-label text-label-sm text-brass-gold">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-sm">Kembali ke Layanan LBH</span>
+      </a>
+      <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+        <span class="px-2.5 py-0.5 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-sm"><span data-design-text-token="label-sm">Litigasi</span></span>
+        <span class="px-2.5 py-0.5 rounded-sm bg-success text-on-success font-label text-label-sm"><span data-design-text-token="label-sm">Gratis SKTM</span></span>
+      </div>
+      <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-primary">Pendampingan Perkara Pidana Pro Bono</h1>
+    </section>
+
+    <section class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-md">
+      <!-- Deskripsi Utama -->
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Ruang Lingkup Layanan</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+          Pembelaan bagi tersangka atau terdakwa kurang mampu sejak tahap penyidikan kepolisian, penuntutan, hingga persidangan Pengadilan Negeri.
+        </p>
+        <div class="border-l-4 border-brass-gold bg-light-surface-container-low rounded-r-md p-gutter-sm">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">Dasar: UU No. 16 Tahun 2011 • KUHAP Pasal 56</span>
+        </div>
+      </div>
+
+      <!-- Kotak Persyaratan Pemohon (Bertumpuk Rapi di Mobile) -->
+      <aside aria-label="Persyaratan Pemohon" class="bg-light-surface-container-lowest border border-light-outline-variant border-t-4 border-t-brass-gold rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">fact_check</span>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Persyaratan Pemohon</h2>
+        </div>
+        <ul class="flex flex-col gap-gutter-xs">
+          <li class="flex items-start gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Fotokopi KTP / Kartu Keluarga pemohon.</span>
+          </li>
+          <li class="flex items-start gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">SKTM Kelurahan/Desa atau kartu PKH/BPNT.</span>
+          </li>
+          <li class="flex items-start gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Surat panggilan atau berkas perkara terkait.</span>
+          </li>
+          <li class="flex items-start gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Penandatanganan Surat Kuasa Khusus di LBH.</span>
+          </li>
+        </ul>
+      </aside>
+
+      <!-- Kotak Jadwal & Kontak LBH (Bertumpuk Rapi di Mobile) -->
+      <aside aria-label="Jadwal dan Kontak LBH" class="bg-deep-navy text-light-on-primary border border-brass-gold rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-title-md text-brass-gold" aria-hidden="true">support_agent</span>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary">Jadwal &amp; Kontak LBH</h2>
+        </div>
+        <div class="flex flex-col gap-gutter-xs border-y border-light-primary-container py-gutter-sm">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Senin–Jumat, 08.30–16.00 WIB</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Klinik LBH Gedung B Lt. 1, Jl. Merdeka Barat No. 48</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container tabular-nums">Hotline 24 Jam: (021) 555-0199</span>
+        </div>
+        <a href="#ajukan-lbh" class="inline-flex items-center justify-center gap-gutter-xs w-full py-2.5 px-gutter-md rounded bg-light-secondary text-light-on-secondary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">gavel</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Ajukan Permohonan Layanan</span>
+        </a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="bg-deep-navy text-light-on-primary border-t-4 border-brass-gold px-gutter-md py-gutter-lg flex flex-col gap-gutter-sm">
+    <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary">STIH Nusantara</span>
+    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">© 2026 STIH Nusantara. Hak Cipta Dilindungi.</span>
+  </footer>
+
+
+</body></html>

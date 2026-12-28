@@ -1,0 +1,648 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Sekolah Tinggi Ilmu Hukum Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brass-gold': '#B8860B',
+        'deep-navy': '#0F2137',
+        'warm-ivory': '#FAF8F4',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'warning': '#9A3412',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0F2137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B3452',
+        'light-on-primary-container': '#EBF1FF',
+        'light-secondary': '#B8860B',
+        'light-on-secondary': '#0F2137',
+        'light-secondary-container': '#FDF3D7',
+        'light-on-secondary-container': '#5D4200',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8F4',
+        'light-on-background': '#1E293B',
+        'light-surface': '#FAF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F0E8',
+        'light-surface-container': '#EDE7DC',
+        'light-surface-container-high': '#E5DEC9',
+        'light-on-surface': '#1E293B',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Info Bar -->
+  <div class="bg-deep-navy text-light-on-primary border-b border-light-primary-container">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex flex-wrap items-center gap-gutter-lg">
+        <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-primary-container">
+          <span class="material-symbols-outlined text-body-md text-brass-gold" aria-hidden="true">location_on</span>
+          <span data-design-text-token="label-sm">Jl. Merdeka Barat No. 48, Jakarta Pusat</span>
+        </span>
+        <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-primary-container">
+          <span class="material-symbols-outlined text-body-md text-brass-gold" aria-hidden="true">call</span>
+          <span data-design-text-token="label-sm" class="tabular-nums">(021) 555-0192</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-primary-container">
+          <span class="material-symbols-outlined text-body-md text-brass-gold" aria-hidden="true">schedule</span>
+          <span data-design-text-token="label-sm">Layanan LBH: Senin–Jumat, 08.30–16.00 WIB</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-3.5 flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="#beranda" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 rounded bg-deep-navy flex items-center justify-center border border-brass-gold">
+          <span class="material-symbols-outlined text-headline-sm text-brass-gold" aria-hidden="true">balance</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-primary leading-tight">STIH Nusantara</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Sekolah Tinggi Ilmu Hukum</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="flex flex-wrap items-center gap-gutter-md">
+        <a href="#beranda" class="px-2 py-1.5 font-label text-label-md text-light-primary border-b-2 border-brass-gold whitespace-nowrap">
+          <span data-design-text-token="label-md">Beranda</span>
+        </a>
+        <a href="#profil" class="px-2 py-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-md">Profil</span>
+        </a>
+        <a href="#program-studi" class="px-2 py-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-md">Program Studi</span>
+        </a>
+        <a href="#fasilitas" class="px-2 py-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-md">Fasilitas</span>
+        </a>
+        <a href="#berita" class="px-2 py-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-md">Berita</span>
+        </a>
+        <a href="#pengumuman" class="px-2 py-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-md">Pengumuman</span>
+        </a>
+        <a href="#lbh" class="px-2 py-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-md">Bantuan Hukum</span>
+        </a>
+        <a href="#artikel" class="px-2 py-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-md">Artikel Hukum</span>
+        </a>
+      </nav>
+
+      <!-- COMPONENT: button-with-icon -->
+      <a href="#admin" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change shrink-0 whitespace-nowrap">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Masuk Admin</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section id="beranda" class="bg-deep-navy text-light-on-primary py-gutter-lg md:py-section border-b-4 border-brass-gold">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md md:gap-gutter-lg">
+          <div class="w-16 h-1 bg-brass-gold"></div>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-primary text-balance">
+            Menegakkan Integritas Akademik dan Pengabdian Keadilan Nusantara
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container max-w-prose text-pretty">
+            Sekolah Tinggi Ilmu Hukum Nusantara menyelenggarakan pendidikan tinggi hukum berbasis riset konstitusional, praktik peradilan modern, serta layanan bantuan hukum cuma-cuma bagi masyarakat.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-secondary -->
+            <a href="#lbh" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary hover:bg-light-secondary-container hover:text-light-on-secondary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">gavel</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Ajukan Bantuan Hukum</span>
+            </a>
+            <a href="#program-studi" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-brass-gold text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Program Studi</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4 Kartu Statistik Ringkas -->
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="bg-light-primary-container border border-brass-gold rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-md text-brass-gold" aria-hidden="true">verified</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary tabular-nums">Unggul</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Akreditasi Institusi BAN-PT</span>
+          </div>
+          <div class="bg-light-primary-container border border-brass-gold rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-md text-brass-gold" aria-hidden="true">school</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary tabular-nums">4.200+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Alumni Advokat &amp; Hakim</span>
+          </div>
+          <div class="bg-light-primary-container border border-brass-gold rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-md text-brass-gold" aria-hidden="true">handshake</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary tabular-nums">1.850+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Perkara Layanan LBH Aktif</span>
+          </div>
+          <div class="bg-light-primary-container border border-brass-gold rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-headline-md text-brass-gold" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary tabular-nums">320+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Jurnal &amp; Kajian Artikel Hukum</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sambutan Ketua STIH Nusantara -->
+    <section id="profil" class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-4">
+          <div class="bg-light-surface-container-lowest p-gutter-sm rounded-md border border-light-outline-variant shadow-sm">
+            <img src="images/image_1.png" alt="Prof. Dr. Hendra Wijaya, S.H., M.H. — Ketua STIH Nusantara" class="w-full aspect-square object-cover rounded">
+            <div class="pt-gutter-md pb-gutter-xs px-gutter-xs">
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Prof. Dr. Hendra Wijaya, S.H., M.H.</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ketua STIH Nusantara</p>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Sambutan Pimpinan Perguruan Tinggi</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary text-balance">
+            Membentuk Sarjana Hukum yang Berilmu, Beretika, dan Berpihak pada Keadilan Substantif
+          </h2>
+          <blockquote class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+              “Pendidikan hukum tidak boleh berhenti pada penguasaan pasal dan doktrin di ruang kuliah. Di STIH Nusantara, setiap mahasiswa ditempa melalui simulasi peradilan semu, riset perundang-undangan yang kritis, serta keterlibatan langsung mendampingi masyarakat pencari keadilan melalui Klinik LBH.”
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Kami mengundang generasi muda, akademisi, dan masyarakat luas untuk memanfaatkan portal ini sebagai jendela informasi akademik, publikasi kajian hukum, dan akses layanan bantuan hukum yang transparan.
+            </p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visi & Misi -->
+    <section class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Landasan Institusi</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Visi &amp; Misi STIH Nusantara</h2>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <article class="lg:col-span-5 bg-deep-navy text-light-on-primary rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg border border-brass-gold">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="inline-flex w-fit items-center px-3 py-1 rounded-sm bg-brass-gold text-light-on-secondary font-label text-label-sm">
+                <span data-design-text-token="label-sm">Visi 2030</span>
+              </span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary text-balance">
+                Menjadi Perguruan Tinggi Ilmu Hukum Unggul di Tingkat Nasional dalam Pengembangan Hukum Berkeadilan dan Pengabdian Masyarakat.
+              </h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+              Berlandaskan nilai konstitusi, etika profesi hukum, dan kemandirian riset akademik.
+            </p>
+          </article>
+
+          <article class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Misi Utama</h3>
+            <ul class="grid grid-cols-1 gap-gutter-md">
+              <li class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-on-secondary-container mt-0.5" aria-hidden="true">check_circle</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Menyelenggarakan pendidikan sarjana dan magister ilmu hukum dengan kurikulum berbasis praktik peradilan dan pembaruan hukum nasional.</p>
+              </li>
+              <li class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-on-secondary-container mt-0.5" aria-hidden="true">check_circle</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Menghasilkan penelitian hukum dan kajian kebijakan publik yang terpublikasi pada jurnal terakreditasi dan berdampak bagi pembentuk undang-undang.</p>
+              </li>
+              <li class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-on-secondary-container mt-0.5" aria-hidden="true">check_circle</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Memperluas akses keadilan melalui Lembaga Bantuan Hukum (LBH) kampus bagi masyarakat tidak mampu secara profesional dan cuma-cuma.</p>
+              </li>
+              <li class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-on-secondary-container mt-0.5" aria-hidden="true">check_circle</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Membangun jejaring kerja sama strategis dengan lembaga peradilan, organisasi advokat, dan perguruan tinggi hukum internasional.</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sorotan Modul Khusus: Layanan Bantuan Hukum (LBH) -->
+    <section id="lbh" class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Pengabdian Keadilan</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Layanan Bantuan Hukum (LBH)</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Layanan konsultasi, pendampingan litigasi, dan mediasi non-litigasi yang ditangani advokat publik dan mahasiswa klinik hukum terlatih.
+            </p>
+          </div>
+          <a href="#modul-lbh" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-on-secondary-container shrink-0">
+            <span data-design-text-token="label-lg">Semua Layanan LBH</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container border border-brass-gold">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Konsultasi</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Buka Pendaftaran</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Konsultasi Hukum Keluarga &amp; Waris</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Telaah awal berkas perkawinan, hak asuh anak, dan pembagian harta warisan sesuai hukum perdata dan kompilasi hukum Islam.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">calendar_today</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Senin &amp; Rabu, 09.00–14.00 WIB</span>
+              </div>
+              <a href="#detail-lbh-1" class="inline-flex items-center justify-center w-full py-2.5 px-gutter-md rounded border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Syarat &amp; Detail</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Litigasi</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Gratis SKTM</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Pendampingan Perkara Pidana Pro Bono</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Pembelaan terdakwa tidak mampu pada tahap penyidikan, penuntutan, hingga persidangan di Pengadilan Negeri.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">calendar_today</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Setiap Hari Kerja, 08.30–16.00 WIB</span>
+              </div>
+              <a href="#detail-lbh-2" class="inline-flex items-center justify-center w-full py-2.5 px-gutter-md rounded border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Syarat &amp; Detail</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-light-primary-container text-light-on-primary-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Non-Litigasi</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Mediasi Terjadwal</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Mediasi Sengketa Ketenagakerjaan</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Penyelesaian perselisihan hubungan industrial, pemutusan hubungan kerja, dan perundingan bipartit secara damai.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">calendar_today</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Selasa &amp; Kamis, 10.00–15.00 WIB</span>
+              </div>
+              <a href="#detail-lbh-3" class="inline-flex items-center justify-center w-full py-2.5 px-gutter-md rounded border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Syarat &amp; Detail</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sorotan Modul Khusus: Artikel Hukum Terbaru -->
+    <section id="artikel" class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Kajian Akademik</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Artikel Hukum Terbaru</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Analisis hukum terkini oleh dosen dan peneliti STIH Nusantara lengkap dengan rujukan peraturan perundang-undangan.
+            </p>
+          </div>
+          <a href="#modul-artikel" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-on-secondary-container shrink-0">
+            <span data-design-text-token="label-lg">Jelajahi Semua Artikel</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <a href="#artikel-1" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant hover:border-brass-gold rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Hukum Pidana</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Penerapan Keadilan Restoratif dalam KUHP Baru</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Menakar batas pemulihan kerugian korban serta peran hakim dalam menjatuhkan pidana alternatif.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Dr. Bagus Pratama, S.H., M.H.</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Dasar Hukum: UU No. 1 Tahun 2023</span>
+            </div>
+          </a>
+
+          <a href="#artikel-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant hover:border-brass-gold rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Hukum Siber</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Kewajiban Pengendali Data Pribadi di Sektor Publik</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Evaluasi kepatuhan instansi pemerintah terhadap standar keamanan pemrosesan data warga negara.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Siti Rahmawati, S.H., LL.M.</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Dasar Hukum: UU No. 27 Tahun 2022</span>
+            </div>
+          </a>
+
+          <a href="#artikel-3" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant hover:border-brass-gold rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Hukum Bisnis</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Tanggung Jawab Direksi dalam Transaksi Aset Digital</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Batasan doktrin business judgment rule ketika perseroan berinvestasi pada instrumen keuangan baru.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Arman Kusuma, S.H., M.Kn.</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Dasar Hukum: UU No. 40 Tahun 2007</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Berita Terbaru & Pengumuman Terbaru -->
+    <section id="berita" class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Berita Terbaru (8 col) -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <div class="flex items-end justify-between">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Berita Terbaru</h2>
+            <a href="#semua-berita" class="font-label text-label-md text-light-primary hover:text-light-on-secondary-container">
+              <span data-design-text-token="label-md">Arsip Berita</span>
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_2.png" alt="Seminar Nasional Reformasi Hukum Acara Pidana" class="w-full h-40 object-cover">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-secondary-container tabular-nums">24 Desember 2026</span>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Seminar Nasional Reformasi Hukum Acara Pidana</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Akademisi dan hakim agung membahas sinkronisasi RKUHAP bersama mahasiswa pascasarjana.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_3.png" alt="Delegasi Peradilan Semu STIH Nusantara" class="w-full h-40 object-cover">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-secondary-container tabular-nums">18 Desember 2026</span>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Tim Peradilan Semu Raih Juara I Piala Mahkamah</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Delegasi mahasiswa menyisihkan 28 perguruan tinggi hukum pada kompetisi tingkat nasional.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+              <img src="images/image_4.png" alt="Penandatanganan Kerja Sama Klinik LBH" class="w-full h-40 object-cover">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-secondary-container tabular-nums">11 Desember 2026</span>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Nota Kesepahaman Klinik LBH dan Pemprov DKI</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Perluasan pos penyuluhan hukum terpadu di 12 kelurahan wilayah Jakarta Pusat.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Pengumuman Terbaru (4 col) -->
+        <div id="pengumuman" class="lg:col-span-4 flex flex-col gap-gutter-lg">
+          <div class="flex items-end justify-between">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Pengumuman</h2>
+            <a href="#semua-pengumuman" class="font-label text-label-md text-light-primary hover:text-light-on-secondary-container">
+              <span data-design-text-token="label-md">Lihat Semua</span>
+            </a>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md divide-y divide-light-outline-variant">
+            <a href="#pengumuman-1" class="p-gutter-md flex flex-col gap-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Penting</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">28 Des 2026</span>
+              </div>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Jadwal Pengisian KRS Semester Genap 2026/2027</p>
+            </a>
+
+            <a href="#pengumuman-2" class="p-gutter-md flex flex-col gap-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Klinik LBH</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">22 Des 2026</span>
+              </div>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Rekrutmen Paralegal Mahasiswa Angkatan XII</p>
+            </a>
+
+            <a href="#pengumuman-3" class="p-gutter-md flex flex-col gap-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Akademik</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">15 Des 2026</span>
+              </div>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Panggilan Naskah Jurnal Hukum Nusantara Vol. 18</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Studi & Fasilitas Kampus -->
+    <section id="program-studi" class="py-section bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Akademik &amp; Sarana</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Program Studi &amp; Fasilitas Kampus</h2>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Sarjana (S1)</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Ilmu Hukum</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Konsentrasi Pidana, Perdata, Tata Negara, dan Hukum Bisnis. Akreditasi Unggul.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Pascasarjana (S2)</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Magister Hukum</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Riset mendalam hukum korporasi, regulasi teknologi, dan peradilan konstitusi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="fasilitas" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <img src="images/image_5.png" alt="Ruang Peradilan Semu STIH Nusantara" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Ruang Peradilan Semu</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Laboratorium simulasi sidang berstandar ruang sidang Pengadilan Negeri untuk praktik beracara.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <img src="images/image_6.png" alt="Perpustakaan Hukum STIH Nusantara" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Perpustakaan Hukum</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Koleksi 28.000+ literatur hukum, himpunan yurisprudensi Mahkamah Agung, dan akses jurnal digital.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <img src="images/image_7.png" alt="Klinik LBH STIH Nusantara" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Klinik LBH</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ruang konsultasi privat bagi pencari keadilan bersama advokat pembimbing dan mahasiswa klinik.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer 4 Kolom -->
+  <footer class="bg-deep-navy text-light-on-primary border-t-4 border-brass-gold">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md text-brass-gold" aria-hidden="true">balance</span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">STIH Nusantara</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+          Jl. Merdeka Barat No. 48, Gambir, Jakarta Pusat 10110
+        </p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container tabular-nums">
+          Telp. (021) 555-0192 | sekretariat@stih-nusantara.ac.id
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-headline text-title-md text-brass-gold">Tautan Cepat</h3>
+        <ul class="flex flex-col gap-gutter-xs">
+          <li><a href="#profil" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="body-md">Profil &amp; Pimpinan</span></a></li>
+          <li><a href="#program-studi" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="body-md">Program Studi S1 &amp; S2</span></a></li>
+          <li><a href="#fasilitas" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="body-md">Fasilitas Kampus</span></a></li>
+          <li><a href="#berita" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary"><span data-design-text-token="body-md">Berita &amp; Pengumuman</span></a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-headline text-title-md text-brass-gold">Jam Layanan LBH</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Senin – Kamis: 08.30 – 16.00 WIB</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Jumat: 08.30 – 15.00 WIB</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Hotline Darurat: (021) 555-0199</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-headline text-title-md text-brass-gold">Akses Sistem</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Portal Manajemen Akademik, Jurnal Hukum, dan Administrasi LBH.</p>
+        <a href="#admin" class="inline-flex w-fit items-center gap-gutter-xs px-gutter-md py-2 rounded border border-brass-gold text-light-on-primary hover:bg-light-primary-container">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Masuk Admin</span>
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">© 2026 Sekolah Tinggi Ilmu Hukum Nusantara. Hak Cipta Dilindungi Undang-Undang.</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">Terakreditasi Unggul BAN-PT</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>
